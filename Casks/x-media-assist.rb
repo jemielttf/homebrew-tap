@@ -1,6 +1,6 @@
 cask "x-media-assist" do
-  version "0.3.8"
-  sha256 "b883a218d152ef5748baa279942840dcb56d357af6f1f001d42448a63d079a37"
+  version "0.4.0"
+  sha256 "d91444cabe64851d5e94973eae5371a274ab71019cb528227fdfb6678d02f7ca"
 
   url "https://github.com/jemielttf/X-MediaAssist-safari/releases/download/v#{version}/X-Media-Assist-#{version}.zip"
   name "X Media Assist"
